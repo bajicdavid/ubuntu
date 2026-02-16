@@ -1,0 +1,80 @@
+./TeamSpeak3-Client-linux_amd64-3.6.2.run 
+./ts3client_linux_amd64 
+nvidia-smi
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+sudo cpupower frequency-set -g performance
+powerprofilesctl get
+sudo powerprofilesctl set performance
+sudo apt install linux-tools-common linux-tools-generic
+sudo nano /etc/systemd/system/cpu-performance.service
+sudo systemctl daemon-reload
+sudo systemctl enable cpu-performance
+sudo systemctl start cpu-performance
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+nvidia-smi -l 1
+watch -n 1 "cat /proc/cpuinfo | grep 'MHz'"
+prime-select query
+nvidia-smi
+sudo apt install mangohud
+mangohud %command%
+xprop | grep_NET_WM_STATE
+sudo apt install gnome-shell-extension-manager
+# Add the AnyDesk GPG key
+sudo apt update
+sudo apt install ca-certificates curl apt-transport-https
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://keys.anydesk.com/repos/DEB-GPG-KEY -o /etc/apt/keyrings/keys.anydesk.com.asc
+sudo chmod a+r /etc/apt/keyrings/keys.anydesk.com.asc
+# Add the AnyDesk apt repository
+echo "deb [signed-by=/etc/apt/keyrings/keys.anydesk.com.asc] https://deb.anydesk.com all main" | sudo tee /etc/apt/sources.list.d/anydesk-stable.list > /dev/null
+# Update apt caches and install the AnyDesk client
+sudo apt update
+sudo apt install anydesk
+sudo apt install gnome-browser-connector
+gnome-shell --version
+sudo apt update && sudo apt upgrade
+sudo snap refresh
+reboot
+nvidia-smi
+sudo apt purge nvidia*
+sudo apt autoremove
+sudo apt install nvidia-driver-470
+nvidia-smi
+reboot
+nvidia-smi
+sudo apt update && sudo apt upgrade
+ne radi 470
+sudo apt purge nvidia*
+sudo apt install nvidia-driver-465
+sudo apt purge nvidia*
+sudo apt purge ~nnvidia*
+sudo apt purge ~nnvidia
+sudo apt install nvidia-driver-470-server 
+sudo apt purge ~nnvidia
+sudo apt update && sudo apt upgrade
+sudo apt install nvidia-driver-590
+nvidia-smi 
+sudo apt update && sudo apt upgrade
+nvidia-smi 
+reboot
+nvidia-smi 
+sudo apt purge ~nnvidia
+sudo apt autoremove
+sudo apt install nvidia-driver-535
+sudo apt update && sudo apt upgrade
+nvidia-smi 
+reboot
+nvidia-smi 
+powerprofilesctl list 
+echo $XDG_SESSION_TYPE
+ps aux | grep cs2
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+./TeamSpeak3-Client-linux_amd64-3.0.16.run
+./TeamSpeak3-Client-linux_amd64-3.6.2.run
+sudo mv TeamSpeak3-Client-linux_amd64 /opt/
+/opt/TeamSpeak3-Client-linux_amd64/ts3client_runscript.sh
+./ts3client_linux_amd64 
+sudo apt install -y   libxcb-cursor0   libxcb-xinerama0   libxcb-icccm4   libxcb-image0   libxcb-keysyms1   libxcb-render-util0   libxcb-xkb1   libxkbcommon-x11-0
+./ts3client_linux_amd64 
+touch ts3client.desktop
+cat .bash_history > /mnt/hdd1tb/history.txt
